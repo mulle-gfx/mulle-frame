@@ -10,7 +10,6 @@
       repo="mulle-frame";
       homepage="https://github.com/mulle-gfx/mulle-frame";
       license="UNLICENSED";
-      version="0.8.1";
    };
    dependencies =
    (
@@ -23,7 +22,7 @@
          user="MulleUI";
       },
       {
-         description="👾 mulle-bitmap describes and handles... bitmaps";
+         description="👾 Integer-based bitmap handling";
          domain="github";
          name="mulle-bitmap";
          repo="mulle-bitmap";
