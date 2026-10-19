@@ -18,7 +18,7 @@
 <!-- mulle&#45;bitmap -->
 <g id="node2" class="node">
 <title>mulle&#45;bitmap</title>
-<g id="a_node2"><a xlink:href="https://github.com/MulleUI/mulle-bitmap" xlink:title="mulle&#45;bitmap">
+<g id="a_node2"><a xlink:href="https://github.com/mulle-gfx/mulle-bitmap" xlink:title="mulle&#45;bitmap">
 <polygon fill="lightgrey" stroke="black" points="257.75,-90 147.25,-90 147.25,-54 257.75,-54 257.75,-90"/>
 <text xml:space="preserve" text-anchor="middle" x="202.5" y="-67.33" font-family="Times,serif" font-size="14.00">mulle&#45;bitmap</text>
 </a>
@@ -33,7 +33,7 @@
 <!-- mulle&#45;geometry -->
 <g id="node3" class="node">
 <title>mulle&#45;geometry</title>
-<g id="a_node3"><a xlink:href="https://github.com/MulleUI/mulle-geometry" xlink:title="mulle&#45;geometry">
+<g id="a_node3"><a xlink:href="https://github.com/mulle-gfx/mulle-geometry" xlink:title="mulle&#45;geometry">
 <polygon fill="lightgrey" stroke="black" points="266.75,-36 138.25,-36 138.25,0 266.75,0 266.75,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="202.5" y="-13.32" font-family="Times,serif" font-size="14.00">mulle&#45;geometry</text>
 </a>
