@@ -1,19 +1,19 @@
 #
-# mulle-geometry nodetype: ${MULLE__GEOMETRY_NODETYPE:-tar}
+# mulle-bitmap nodetype: ${MULLE__BITMAP_NODETYPE:-tar}
 #
-export MULLE__GEOMETRY_NODETYPE="git"
+export MULLE__BITMAP_NODETYPE="git"
 
 
 #
-# mulle-geometry url: ${MULLE__GEOMETRY_URL:-https://github.com/MulleUI/mulle-geometry/archive/${MULLE_TAG}.tar.gz}
+# mulle-bitmap url: ${MULLE__BITMAP_URL:-https://github.com/mulle-gfx/mulle-bitmap/archive/${MULLE_TAG}.tar.gz}
 #
-export MULLE__GEOMETRY_URL="https://github.com/MulleUI/mulle-geometry.git"
+export MULLE__BITMAP_URL="https://github.com/mulle-gfx/mulle-bitmap.git"
 
 
 #
-# mulle-geometry branch: ${MULLE__GEOMETRY_BRANCH}
+# mulle-bitmap branch: ${MULLE__BITMAP_BRANCH}
 #
-export MULLE__GEOMETRY_BRANCH="prerelease"
+export MULLE__BITMAP_BRANCH="prerelease"
 
 
 #
@@ -35,20 +35,20 @@ export MULLE__CORE_BRANCH="prerelease"
 
 
 #
-# mulle-bitmap nodetype: ${MULLE__BITMAP_NODETYPE:-tar}
+# mulle-geometry nodetype: ${MULLE__GEOMETRY_NODETYPE:-tar}
 #
-export MULLE__BITMAP_NODETYPE="git"
+export MULLE__GEOMETRY_NODETYPE="git"
 
 
 #
-# mulle-bitmap url: ${MULLE__BITMAP_URL:-https://github.com/MulleUI/mulle-bitmap/archive/${MULLE_TAG}.tar.gz}
+# mulle-geometry url: ${MULLE__GEOMETRY_URL:-https://github.com/mulle-gfx/mulle-geometry/archive/${MULLE_TAG}.tar.gz}
 #
-export MULLE__BITMAP_URL="https://github.com/MulleUI/mulle-bitmap.git"
+export MULLE__GEOMETRY_URL="https://github.com/mulle-gfx/mulle-geometry.git"
 
 
 #
-# mulle-bitmap branch: ${MULLE__BITMAP_BRANCH}
+# mulle-geometry branch: ${MULLE__GEOMETRY_BRANCH}
 #
-export MULLE__BITMAP_BRANCH="prerelease"
+export MULLE__GEOMETRY_BRANCH="prerelease"
 
 
