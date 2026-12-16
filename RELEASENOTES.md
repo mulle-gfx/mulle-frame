@@ -1,3 +1,18 @@
+### 0.8.2
+
+
+
+
+* Explain how to add mulle-frame as a cmake subproject via FetchContent, including its dependencies and target linkage
+* Add the mulle-sde add alternative
+* Simplify the install instructions and reference the latest tar/zip archives
+
+
+
+* Note that mulle-frame is a component of the mulle-gfx library and is usually not added individually
+* Replace the CMake FetchContent subproject instructions with mulle-sde and clib add methods
+* Simplify the CMake install example and add a "Install with mulle-sde" heading
+
 ### 0.8.1
 
 
